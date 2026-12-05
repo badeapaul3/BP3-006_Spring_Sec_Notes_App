@@ -4,11 +4,11 @@ spring:
   security:
     user:
       name: user
-      password: ${DB_PASSWORD}
+      password:${DB_PASSWORD}
   datasource:
     url: jdbc:mysql://localhost:3306/securenotes
     username: root
-    password: ${DB_PASSWORD}
+    password:${DB_PASSWORD}
   jpa:
     hibernate:
       ddl-auto: update
